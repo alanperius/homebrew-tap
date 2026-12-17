@@ -1,9 +1,9 @@
 cask "anchorterm" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.5.6"
-  sha256 arm:   "0919a1954fc04cbbaf8918d599d0432051cfa814214922d812c8f21c7c765e10",
-         intel: "54d41409a456ef64efc44f29da733403970d5ffc97164128f95d9893052db6fb"
+  version "1.5.7"
+  sha256 arm:   "0a35fb7b92c118d24ab86509836e93fd177b13315a1b9a9c8d958f137428b888",
+         intel: "951164a0251e3a34e37842ba9070e0fbd07ff7d8b5b63c274cdc4d6f58335a86"
 
   url "https://github.com/alanperius/anchorterm-releases/releases/download/v#{version}/AnchorTerm-#{arch}.dmg"
   name "AnchorTerm"
